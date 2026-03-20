@@ -1,0 +1,32 @@
+{
+  "name": "@t8n/tsocket",
+  "version": "1.0.0",
+  "description": "The ultimate highly advanced functions-based extended WebSocket extension for TitanPL.",
+  "type": "module",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "createSocket.js",
+    "runtime.js",
+    "client.js",
+    "rooms.js",
+    "middleware.js",
+    "protocol.js"
+  ],
+  "keywords": [
+    "titanpl",
+    "titan",
+    "extension"
+  ],
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@titanpl/core": "latest",
+    "@titanpl/native": "latest",
+    "@titanpl/node": "latest"
+  }
+
+}

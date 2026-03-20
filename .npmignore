@@ -1,0 +1,15 @@
+# Exclude all dev tools and tests from the published package
+test-app/
+utils/
+.gitignore
+.npmignore
+package-lock.json
+titan.json
+
+# Logs
+*.log
+
+# Workspace
+.idea/
+.vscode/
+.DS_Store

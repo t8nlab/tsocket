@@ -1,0 +1,6 @@
+{
+  "name": "@t8n/tsocket",
+  "version": "1.0.0",
+  "main": "index.js",
+  "description": "The ultimate highly advanced functions-based extended WebSocket extension for TitanPL."
+}
